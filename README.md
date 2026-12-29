@@ -1,3 +1,6 @@
+> [!NOTE]
+> These tasks have not been ported to PHP 8. [appserver.io 2.0](https://github.com/appserver-io/appserver) and its packages do not use them anymore.
+
 # Tasks for Robo
 
 [![Latest Stable Version](https://img.shields.io/packagist/v/appserver-io/robo-tasks.svg?style=flat-square)](https://packagist.org/packages/appserver-io/robo-tasks) 
